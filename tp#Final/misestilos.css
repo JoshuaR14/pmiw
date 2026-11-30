@@ -1,0 +1,26 @@
+body {
+    background-color: #141414;
+    font-family: arial, sans-serif;
+}
+.navbar{
+    background-color: #000000;
+
+}
+.navbar-brand{
+    color: #d62828;
+    font-weight: bold;
+}
+.principio {
+    background-color: #080808;
+    text-align: center;
+    padding: 100px 20px;
+}
+.principio h1 {
+    color: #FF0000;
+    font-size: 45px;
+    font-weight: bold;
+}
+.principio p {
+    color: #FFFFFF;
+    font-size: 20px;
+}
