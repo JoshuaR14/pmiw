@@ -1,6 +1,15 @@
+@font-face {
+    font-family: 'MiFuenteFNAF';
+    src: url('fuente/FiveFontsatFreddys-Regular.ttf');
+}
+
 body {
     background-color: #1a1919;
     font-family: arial, sans-serif;
+}
+
+h1, h2 {
+    text-align: center;
 }
 
 .navbar {
@@ -20,6 +29,7 @@ body {
 }
 
 .principio h1 {
+    font-family: 'MiFuenteFNAF', sans-serif;
     color: #FF0000;
     font-size: 45px;
     font-weight: bold;
@@ -36,13 +46,17 @@ body {
 }
 
 .seccion1 h2 {
+    font-family: 'MiFuenteFNAF', sans-serif;
     color: #f7f7f7;
-    text-align: center;
     font-size: 35px;
     font-weight: bold;
 }
 
 .seccion1 p {
+    color: #f7f7f7;
+}
+
+.seccion1 h3 {
     color: #f7f7f7;
 }
 
@@ -52,6 +66,7 @@ body {
 }
 
 .seccion0 h2 {
+    font-family: 'MiFuenteFNAF', sans-serif;
     color: #f7f7f7;
     font-size: 35px;
     font-weight: bold;
@@ -61,10 +76,19 @@ body {
     color: #f7f7f7;
 }
 
-h3 {
+.seccion2 {
+    padding: 100px 20px;
+}
+
+.seccion2 h2 {
+    font-family: 'MiFuenteFNAF', sans-serif;
     color: #f7f7f7;
     font-size: 35px;
     font-weight: bold;
+}
+
+.seccion2 p {
+    color: #f7f7f7;
 }
 
 .centrado {
@@ -83,4 +107,7 @@ h3 {
     text-decoration: none;
     font-size: 20px;
     margin: 0px 20px;
+}
+.nombre{
+    font-family: 'MiFuenteFNAF', sans-serif;
 }
