@@ -24,3 +24,14 @@ body {
     color: #FFFFFF;
     font-size: 20px;
 }
+.seccion1 {
+    background-color: #422929;
+    text-align: center;
+    padding: 100px 20px;
+    h2{
+    color: #f7f7f7;
+    font-size: 35px;
+    font-weight: bold;
+    }
+    p {color: #f7f7f7;}
+}
