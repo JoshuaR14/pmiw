@@ -1,17 +1,19 @@
 body {
-    background-color: #141414;
+    background-color: #1a1919;
     font-family: arial, sans-serif;
 }
 .navbar{
-    background-color: #000000;
-
+    background-color: #1a1919;
+    
 }
 .navbar-brand{
     color: #d62828;
+    
     font-weight: bold;
+
 }
 .principio {
-    background-color: #080808;
+    background-color: #000000;
     text-align: center;
     padding: 100px 20px;
 }
@@ -25,8 +27,7 @@ body {
     font-size: 20px;
 }
 .seccion1 {
-    background-color: #422929;
-    text-align: center;
+    text-align: left;
     padding: 100px 20px;
     h2{
     color: #f7f7f7;
