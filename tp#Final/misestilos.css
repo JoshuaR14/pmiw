@@ -3,19 +3,17 @@ body {
     font-family: arial, sans-serif;
 }
 .navbar{
-    background-color: #1a1919;
-    
+    background-color: #000000;
 }
 .navbar-brand{
-    color: #d62828;
-    
+    color: #afabab;
     font-weight: bold;
-
 }
 .principio {
     background-color: #000000;
     text-align: center;
-    padding: 100px 20px;
+    padding: 80px 80px;
+    margin: 50px;
 }
 .principio h1 {
     color: #FF0000;
@@ -27,12 +25,14 @@ body {
     font-size: 20px;
 }
 .seccion1 {
-    text-align: left;
+    
     padding: 100px 20px;
     h2{
     color: #f7f7f7;
+    text-align: center;
     font-size: 35px;
     font-weight: bold;
     }
     p {color: #f7f7f7;}
+    text-align: left;
 }
