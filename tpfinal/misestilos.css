@@ -1,0 +1,72 @@
+body {
+    background-color: #1a1919;
+    font-family: arial, sans-serif;
+}
+.navbar{
+    background-color: #000000;
+}
+.navbar-brand{
+    color: #afabab;
+    font-weight: bold;
+}
+.principio {
+    background-color: #000000;
+    text-align: center;
+    padding: 80px 80px;
+    margin: 50px;
+}
+.principio h1 {
+    color: #FF0000;
+    font-size: 45px;
+    font-weight: bold;
+}
+.principio p {
+    color: #FFFFFF;
+    font-size: 20px;
+}
+.seccion1 {
+    
+    padding: 100px 20px;
+    h2{
+    color: #f7f7f7;
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    }
+    p {color: #f7f7f7;}
+    text-align: left;
+}
+.seccion0 {
+    text-align: left;
+    padding: 101px 20px;
+    h2 {
+    color: #f7f7f7;
+    font-size: 35px;
+    font-weight: bold;
+    }
+    p {color: #f7f7f7;}
+}
+
+h3 {
+            color: #f7f7f7;
+        font-size: 35px;
+        font-weight: bold;
+
+}
+
+.centrado {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.volver{
+    display: inline-block;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    padding: 6px 14px;
+    border: 2px solid rgb(122, 122, 122);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 20px;   
+    margin: 0px 20px;
+}
