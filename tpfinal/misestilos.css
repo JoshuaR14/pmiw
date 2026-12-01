@@ -14,6 +14,7 @@ h1, h2 {
 
 .navbar {
     background-color: #000000;
+    font-family: 'MiFuenteFNAF', sans-serif;
 }
 
 .navbar-brand {
@@ -22,10 +23,27 @@ h1, h2 {
 }
 
 .principio {
+    position: relative;
     background-color: #000000;
-    text-align: center;
-    padding: 80px 80px;
     margin: 50px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.img-carrusel {
+    height: 300px;
+    object-fit: cover;
+    filter: brightness(45%);
+}
+
+.texto-encima {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 90%;
+    z-index: 2;
 }
 
 .principio h1 {
@@ -108,9 +126,11 @@ h1, h2 {
     font-size: 20px;
     margin: 0px 20px;
 }
-.nombre{
+
+.nombre {
     font-family: 'MiFuenteFNAF', sans-serif;
 }
-h3{
+
+h3 {
     font-family: 'MiFuenteFNAF', sans-serif;
 }
