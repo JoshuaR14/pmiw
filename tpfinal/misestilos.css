@@ -134,3 +134,9 @@ h1, h2 {
 h3 {
     font-family: 'MiFuenteFNAF', sans-serif;
 }
+
+footer h4{
+    font-family: 'MiFuenteFNAF', sans-serif;
+    color: #f7f7f7;
+    padding: 20px 14px;
+}
